@@ -1,6 +1,6 @@
 # Turn-Based Battle (C++20)
 
-A small console turn-based battle game written in C++20. You fight an AI-controlled
+A small console turn-based battle game written in C++20. You fight a simplified AI-controlled
 enemy: each turn you can attack or heal, spending SP to restore HP. Damage is random
 (20-30), and the enemy only considers healing when its HP is low. The first to reach
 0 HP loses.
