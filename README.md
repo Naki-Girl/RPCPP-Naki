@@ -16,4 +16,6 @@ In CLion, just open the folder and run the `main.cpp` target.
 
 ## Screenshot
 
-![Gameplay screenshot](gender.png)
+![Gameplay screenshot](screenshot.png)
+JOHN 1000 is the PLAYER
+THE FRENCH OILER is the ENEMY
